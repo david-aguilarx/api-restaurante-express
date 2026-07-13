@@ -14,7 +14,7 @@ app.get('/', (req, res) => {
 
 // Aquí vamos agregando las rutas en los siguientes módulos:
  app.use('/api/auth', require('./routes/auth.routes'));
-// app.use('/api/mesas', require('./routes/mesas.routes'));
+ app.use('/api/mesas', require('./routes/mesas.routes'));
 // app.use('/api/reservaciones', require('./routes/reservaciones.routes'));
 
 module.exports = app;
