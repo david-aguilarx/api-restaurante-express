@@ -12,8 +12,8 @@ app.get('/', (req, res) => {
   res.json({ message: 'API de Reservaciones - Restaurante funcionando correctamente' });
 });
 
-// Aquí iremos agregando las rutas en los siguientes módulos:
-// app.use('/api/auth', require('./routes/auth.routes'));
+// Aquí vamos agregando las rutas en los siguientes módulos:
+ app.use('/api/auth', require('./routes/auth.routes'));
 // app.use('/api/mesas', require('./routes/mesas.routes'));
 // app.use('/api/reservaciones', require('./routes/reservaciones.routes'));
 
